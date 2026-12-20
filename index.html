@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Smart Desk Clock A؛ ساعت رومیزی هوشمند با کنترل لمسی و حرکتی.">
+<title>Smart Desk Clock A</title>
+<style>
+:root{color-scheme:dark;--bg:#090d14;--panel:#121a27;--line:#263448;--muted:#9aabc0;--accent:#8bd5ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 75% 0,#1a2c40 0,transparent 34%),var(--bg);color:#f4f7fb;font-family:Tahoma,Arial,sans-serif}
+.wrap{max-width:1050px;margin:auto;padding:24px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:18px}
+.brand{font-weight:800;letter-spacing:.5px}.pill{border:1px solid #31516b;color:#a8ddff;border-radius:99px;padding:7px 12px;font-size:12px}
+.hero{padding:42px 0 26px}.eyebrow{color:var(--accent);font-size:13px}.hero h1{font-size:clamp(30px,6vw,54px);margin:12px 0}.hero p{color:var(--muted);max-width:650px;line-height:2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{background:linear-gradient(145deg,#172233,#101722);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 35px #0003}
+.card h2,.card h3{margin-top:0}.clock{font-size:clamp(38px,8vw,64px);font-weight:700;direction:ltr;text-align:center;margin:14px 0}.muted{color:var(--muted)}.features{margin:26px 0}.features .card p{color:var(--muted);line-height:1.9}
+button{border:0;border-radius:11px;padding:12px 17px;background:#a8ddff;color:#08111b;font-weight:700;cursor:pointer}button.secondary{background:#243448;color:#eef6ff;border:1px solid #3a506a}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.login{max-width:440px;margin:26px auto}.login label{display:block;color:var(--muted);margin:13px 0 7px}input{width:100%;padding:13px;border:1px solid var(--line);border-radius:10px;background:#0b121d;color:white}footer{border-top:1px solid var(--line);margin-top:35px;padding:22px 0;color:var(--muted);font-size:12px;line-height:1.9}
+.notice{font-size:12px;color:#ffdc9b;line-height:1.8}.hidden{display:none}
+</style>
+</head>
+<body><main class="wrap">
+<header class="top"><div class="brand">◉ SMART DESK CLOCK A</div><span class="pill">وب‌سایت رسمی محصول</span></header>
+<section class="hero"><div class="eyebrow">SMART • SIMPLE • CONNECTED</div><h1>زمان، با کنترل هوشمندتر.</h1><p>داشبورد همراه ساعت رومیزی هوشمند شما؛ وضعیت دستگاه، تنظیمات حرکتی و امکانات آینده را از یک رابط ساده و مدرن مدیریت کنید.</p><div class="actions"><button onclick="document.querySelector('#login').scrollIntoView({behavior:'smooth'})">ورود کاربران مجاز</button><button class="secondary" onclick="document.querySelector('#features').scrollIntoView({behavior:'smooth'})">آشنایی با امکانات</button></div></section>
+<section class="grid">
+<div class="card"><div class="muted">نمایش ساعت (نمونه)</div><div class="clock" id="clock">--:--:--</div><div class="muted" style="text-align:center" id="date"></div></div>
+<div class="card"><h3>وضعیت دستگاه</h3><p class="muted">اتصال ساعت پس از راه‌اندازی سرور و جفت‌سازی دستگاه نمایش داده می‌شود.</p><span class="pill">هنوز متصل نشده</span></div>
+<div class="card"><h3>حریم خصوصی</h3><p class="muted">صفحه عمومی است؛ کنترل و تغییر تنظیمات فقط پس از احراز هویت کاربران مجاز فعال خواهد شد.</p><span class="pill">کنترل محدود به کاربران مجاز</span></div>
+</section>
+<section id="features" class="features grid">
+<div class="card"><h3>کنترل حرکتی</h3><p>انتخاب عملکرد حرکت دست، حساسیت سنسور و فعال یا غیرفعال کردن ژست‌ها.</p></div>
+<div class="card"><h3>نمایشگر و ساعت</h3><p>تنظیم روشنایی، ظاهر صفحه، ساعت، تاریخ و زنگ هشدار.</p></div>
+<div class="card"><h3>آب‌وهوا و حسگرها</h3><p>نمایش دما، رطوبت و فشار پس از اتصال سنسورها و سرویس داده.</p></div>
+</section>
+<section id="login" class="card login"><h2>ورود کاربران مجاز</h2><p class="muted">ورود با ایمیل و رمز عبور</p>
+<form onsubmit="event.preventDefault();document.querySelector('#msg').textContent='این نسخه فقط پیش‌نمایش ظاهری است؛ ورود واقعی تا راه‌اندازی سرور و احراز هویت فعال نیست.'">
+<label for="email">ایمیل</label><input id="email" type="email" autocomplete="username" placeholder="name@example.com" required>
+<label for="password">رمز عبور</label><input id="password" type="password" autocomplete="current-password" placeholder="رمز عبور" required>
+<div class="actions"><button type="submit">ورود</button><button class="secondary" type="button" onclick="document.querySelector('#msg').textContent='بازیابی رمز پس از اتصال سرویس ایمیل فعال می‌شود.'">فراموشی رمز</button></div>
+<p id="msg" class="notice" aria-live="polite"></p></form></section>
+<footer>© Smart Desk Clock A — نسخه پیش‌نمایش طراحی. این فایل هنوز به سرور، حساب کاربری واقعی، ایمیل یا ESP32 متصل نیست. برای انتشار عمومی باید دامنه و میزبانی تهیه و احراز هویت امن سمت سرور پیاده‌سازی شود.</footer>
+</main>
+<script>
+function tick(){const d=new Date();document.getElementById('clock').textContent=d.toLocaleTimeString('fa-IR',{hour12:false});document.getElementById('date').textContent=d.toLocaleDateString('fa-IR',{weekday:'long',year:'numeric',month:'long',day:'numeric'});}
+tick();setInterval(tick,1000);
+</script></body></html>
